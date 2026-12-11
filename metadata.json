@@ -1,0 +1,8 @@
+{
+  "name": "Abisjeet & Pooja — Wedding Invitation",
+  "description": "Animated Indian wedding invitation studio for Abisjeet and Pooja featuring four illustrated story chapters, classical melody, and customizable ceremony cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
